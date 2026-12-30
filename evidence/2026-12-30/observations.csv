@@ -1,33 +1,33 @@
-﻿样本 Synthetic ID,方向 Label,原始 A,原始 B,轻度模糊 A,轻度模糊 B,较强模糊 A,较强模糊 B,恢复原始 A,恢复原始 B
-H01,H,H,H,H,H,H,H,H,H
-H02,H,H,H,H,H,H,H,H,H
-H03,H,H,H,H,H,H,H,H,H
-H04,H,H,H,H,H,H,H,H,H
-H05,H,H,H,H,H,H,H,H,H
-H06,H,H,H,H,H,H,H,H,H
-H07,H,H,H,H,H,H,H,H,H
-H08,H,H,H,H,H,V,V,H,H
-H09,H,H,H,H,H,V,V,H,H
-H10,H,H,H,H,H,V,V,H,H
-H11,H,H,H,H,H,H,H,H,H
-H12,H,H,H,H,H,V,V,H,H
-H13,H,H,H,H,H,V,V,H,H
-H14,H,H,H,H,H,V,V,H,H
-H15,H,H,H,H,H,H,H,H,H
-H16,H,H,H,H,H,H,H,H,H
-V01,V,V,V,V,V,V,V,V,V
-V02,V,V,V,V,V,V,V,V,V
-V03,V,V,V,V,V,V,V,V,V
-V04,V,V,V,V,V,V,V,V,V
-V05,V,V,V,V,V,V,V,V,V
-V06,V,V,V,V,V,V,V,V,V
-V07,V,V,V,V,V,V,V,V,V
-V08,V,V,V,V,V,V,V,V,V
-V09,V,V,V,V,V,V,V,V,V
-V10,V,V,V,V,V,V,V,V,V
-V11,V,V,V,V,V,V,V,V,V
-V12,V,V,V,V,V,V,V,V,V
-V13,V,V,V,V,V,V,V,V,V
-V14,V,V,V,V,V,V,V,V,V
-V15,V,V,V,V,V,V,V,V,V
-V16,V,V,V,V,V,V,V,V,V
+﻿样本 Synthetic ID,方向 Label,原始 A / Original A,原始 B / Original B,轻度模糊 A / Mild blur A,轻度模糊 B / Mild blur B,较强模糊 A / Stronger blur A,较强模糊 B / Stronger blur B,恢复原始 A / Original restored A,恢复原始 B / Original restored B,产品 Product,版本 Version,日期 Date,范围 Scope
+H01,H,H,H,H,H,H,H,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H02,H,H,H,H,H,H,H,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H03,H,H,H,H,H,H,H,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H04,H,H,H,H,H,H,H,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H05,H,H,H,H,H,H,H,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H06,H,H,H,H,H,H,H,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H07,H,H,H,H,H,H,H,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H08,H,H,H,H,H,V,V,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H09,H,H,H,H,H,V,V,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H10,H,H,H,H,H,V,V,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H11,H,H,H,H,H,H,H,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H12,H,H,H,H,H,V,V,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H13,H,H,H,H,H,V,V,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H14,H,H,H,H,H,V,V,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H15,H,H,H,H,H,H,H,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+H16,H,H,H,H,H,H,H,H,H,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V01,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V02,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V03,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V04,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V05,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V06,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V07,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V08,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V09,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V10,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V11,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V12,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V13,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V14,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V15,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy
+V16,V,V,V,V,V,V,V,V,V,煦飞智能天衍 / XuFei TianYan,V0.1B,2026-12-30,合成图案·同机同模型两次运行，非航拍精度 / Synthetic patterns; two runs of one model on one computer; not aerial accuracy

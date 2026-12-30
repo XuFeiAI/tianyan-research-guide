@@ -25,7 +25,7 @@ Detail from the TianYan workbench. The evaluation task wrote the counts to the j
 
 ## Audit the result without installing software
 
-Open the [per-image observations](observations.csv). H means horizontal and V means vertical. Each row represents one base image. The second column is the reference orientation set at generation. The next four column pairs follow the order of the table above, A then B in each pair.
+Open the [per-image observations](observations.csv). H means horizontal and V means vertical. Each row represents one base image. The second column is the reference orientation set at generation. The next four column pairs follow the order of the table above, A then B in each pair. The last four columns identify the product, version, date and scope.
 
 1. **Repeatability:** Compare A with B within the same row and condition. All 32 × 4 = 128 pairs match.
 2. **Correctness:** Compare the stronger-blur predictions with the label in each row. In both processes the errors were H08, H09, H10, H12, H13 and H14. H08, for example, was labeled H, but both processes predicted V.
@@ -42,3 +42,7 @@ The chart records the fitting phase. Declining training loss is not evidence tha
 **Scope.** This test covers fresh-process inference on one machine with a fixed model, and changes under two relative levels of blur. It does not test independent retraining, cross-device replication or performance in flight. The blur levels are not camera specifications. The public table supports checking the arithmetic, not reconstructing the model.
 
 [Separate experiment: feedback vs fixed replay](feedback.en.md) · [XuFei TianYan research platform](https://www.xufeiai.com/en/tianyan/)
+
+---
+
+© 2026 Jiangsu XuFei Intelligent Technology Co., Ltd. · For reading, internal evaluation and teaching. No product software or software license is included.
